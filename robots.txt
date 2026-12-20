@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://drparthm.github.io/grin-and-braces/sitemap.xml
+
 User-agent: OAI-SearchBot
 Allow: /
-
-Sitemap: https://drparthm.github.io/grin-and-braces/sitemap.xml

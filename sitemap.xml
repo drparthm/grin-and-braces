@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://drparthm.github.io/grin-and-braces/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://drparthm.github.io/grin-and-braces/</loc></url>
+  <url><loc>https://drparthm.github.io/grin-and-braces/braces-treatment.html</loc></url>
+  <url><loc>https://drparthm.github.io/grin-and-braces/clear-aligners.html</loc></url>
+  <url><loc>https://drparthm.github.io/grin-and-braces/orthodontist-dr-parth-mehta.html</loc></url>
+  <url><loc>https://drparthm.github.io/grin-and-braces/root-canal-treatment.html</loc></url>
+  <url><loc>https://drparthm.github.io/grin-and-braces/dental-implants.html</loc></url>
+  <url><loc>https://drparthm.github.io/grin-and-braces/pediatric-dentistry.html</loc></url>
 </urlset>
